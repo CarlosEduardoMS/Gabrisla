@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espero que você goste 💌🎁</title>
+
+    <style>
+        body {
+            background-image: url(Fundo-cartinha.png);
+            background-size: 49% auto;
+            background-position: center; 
+        }
+
+        .painelF {
+
+            justify-content: center;
+            margin: auto;
+            background-color: whitesmoke;
+            width: 40%;
+            height: 60%;
+            border-radius: 20px
+        }
+
+
+        h1 {
+            max-width: 480px;
+            text-align: center;
+            margin: 60px auto;
+            font-family: 'Courier New', Courier, monospace;
+            color: black;
+        }
+
+        h1::after {
+            content: '|';
+            opacity: 1;
+            margin-left: 5px;
+            display: inline-block;
+            animation: blink .7s infinite;
+        }
+
+        p {
+            max-width: 480px;
+            margin: 60px auto;
+            font-family: 'Courier New', Courier, monospace;
+            color: black;
+        }
+        p::after {
+            content: '|';
+            opacity: 1;
+            margin-left: 5px;
+            display: inline-block;
+            animation: blink .7s infinite;
+        }
+
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <div class="painelF">
+
+        <h1>Bom esta é uma carta digital pra te dizer o quanto eu te amo . </h1>
+        <hr>
+        <p>Nunca te enviei uma cartinha então decidi escrever essa aqui assim.
+            Não sou muito bom com palavras, mas quero que você saiba o quanto sou grato por ter te conhecido.
+            A cada dia, tenho mais certeza de que quero você ao meu lado em todos os dias da minha vida.
+            Quero comemorar todos os seus aniversários até estarmos bem velhinhos kkkk.
+            Obrigado por ser essa mulher linda, forte, segura e, principalmente, mais responsável do que eu kkk.
+            Obrigado por estar comigo nos momentos difíceis.
+            Obrigado por ser o amor da minha vida.
+            Com carinho,  
+            Kadu. 
+        </p>
+
+
+    </div>
+
+</body>
+<script>
+
+
+    function typeWriter(elemento) {
+        const textoArray = elemento.innerHTML.split('');
+        elemento.innerHTML = '';
+        textoArray.forEach((letra, i) => {
+            setTimeout(() => elemento.innerHTML += letra, 75 * i);
+        });
+    }
+
+
+
+
+
+    // Se estiver tendo problemas com performance, utilize o FOR loop como abaixo no local do forEach
+    // function typeWriter(elemento) {
+    //   const textoArray = elemento.innerHTML.split('');
+    //   elemento.innerHTML = '';
+    //   for(let i = 0; i < textoArray.length; i++) {
+    //     setTimeout(() => elemento.innerHTML += textoArray[i], 75 * i);
+    //   }
+    // }
+
+    const titulo = document.querySelector('h1');
+    typeWriter(titulo);
+
+    typeWriter(document.querySelector('p'));
+
+</script>
+
+
+
+</html>

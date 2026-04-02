@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 Feliz 25 Anos</title>
+
+    <style>
+        body {
+            background-image: url(fundo1.jpg);
+            background-size: 100% auto;
+            background-position: center;
+        }
+
+        .painelF {
+            position: center;
+            margin: auto;
+            background-color: white;
+            width: 40%;
+            height: 60%;
+            border-style: solid;
+            border-color: cadetblue;
+            border-radius: 20px;
+            text-align: center;
+            padding-top: 2%;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+
+        #sim {
+            height: 40px;
+            width: 60px;
+            background-color: cadetblue;
+            border: 2px solid white;
+            border-radius: 10px;
+            color: white;
+            margin-left: -50px;
+        }
+
+        #nao {
+            position: absolute;
+            height: 40px;
+            width: 60px;
+            background-color: cadetblue;
+            border: 2px solid white;
+            border-radius: 10px;
+            color: white;
+            margin-left: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <div class="painelF">
+        <h1> Feliz 25 anos Gabrisla</h1>
+
+        <img src="happy-birthday.gif" alt="" height="40%" width="40%" style="border-radius: 10px;">
+
+        <h2>Ola, eu sou uma cartinha de Feliz Aniversário e acho que de amor também.</h2>
+        <h2>Você gostaria de me ler ?</h2>
+        <h4>Obs: É pra clicar no não</h4>
+
+        <a href="Cartinha.html"><button id="sim"> Sim </button></a>
+        <button onmouseover="fuja()" id="nao"> Não </button>
+    </div>
+
+
+
+    <script>
+        function fuja() {
+            var botaoNao = document.getElementById("nao")
+
+            var larguraJanela = window.innerWidth;
+            var alturaJanela = window.innerHeight;
+
+            var maxX = larguraJanela - botaoNao.offsetWidth;
+            var maxY = alturaJanela - botaoNao.offsetHeight;
+
+            var aleatorioX = Math.floor(Math.random() * maxX);
+            var aleatorioY = Math.floor(Math.random() * maxY);
+
+            botaoNao.style.left = aleatorioX + "px";
+            botaoNao.style.top = aleatorioY + "px";
+
+
+        }
+    </script>
+
+
+
+
+</body>
+
+</html>
